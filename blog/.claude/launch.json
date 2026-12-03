@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dev",
+      "runtimeExecutable": "/Users/markbowley/Projects/blog/blog/.claude/dev-with-node20.sh",
+      "runtimeArgs": [],
+      "port": 4321
+    }
+  ]
+}
