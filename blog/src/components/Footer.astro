@@ -2,9 +2,12 @@
 const today = new Date();
 ---
 <div class="container">
-<h3>Hear more from me</h3>
-<p class="small">I write a Substack called More Making.</p>
-<iframe src="https://moremaking.substack.com/embed?transparent=1&light=1" width="480" height="150" style="border: 0; background: transparent" frameborder="0" scrolling="no"></iframe>
+<a class="newsletter-pill" href="https://moremaking.substack.com/subscribe" target="_blank" rel="noopener noreferrer">
+  <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+    <path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z" />
+  </svg>
+  I write <strong>More Making</strong> on Substack
+</a>
 </div>
 <footer>
 	<p>&copy; {today.getFullYear()} Mark Bowley. All rights reserved. <a target="_blank" href="https://bowleydesign.com/">Bowley Design Ltd</a></p>
@@ -60,7 +63,23 @@ const today = new Date();
 		margin: auto;
 		padding: 2rem 0;
 	}
-	.container h3 {
+	.newsletter-pill {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5rem;
+		font-size: 0.85rem;
+		color: var(--gray);
+		border: 1px solid var(--gray-light);
+		border-radius: 3px;
+		padding: 0.4rem 1rem;
+		text-decoration: none;
+	}
+	.newsletter-pill strong {
+		color: var(--gray-dark);
+	}
+	.newsletter-pill:hover {
+		color: var(--accent);
+		border-color: var(--accent);
 	}
 	footer {
 		background: linear-gradient(var(--gray-gradient)) no-repeat;
