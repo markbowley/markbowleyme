@@ -3,7 +3,7 @@ title: "I told 200 people my AI agent turns down money"
 description: "The Saturday I stood on stage in Shoreditch"
 pubDate: 2026-12-04
 heroImage: '../../assets/shipyard-me.webp'
-tags: ["thoughts", "buildiong-online"]
+tags: ["thoughts", "building-online", "ai", "news"]
 ---
 
 
