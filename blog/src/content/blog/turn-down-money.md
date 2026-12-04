@@ -25,9 +25,9 @@ But, why not? How often does a chance like this come along?
 
 Somewhere in the middle of it, I realised I was actually enjoying myself.
 
-For those who don’t know, demo day pitches are a strict three mins. No overruns. So I didn’t want to just deliver a forgetful. Digging into it I realised I had a slightly odd story to tell. Most people at a demo day are showing how their product makes money. Mine was about an agent called Mo that says NO to money (sometimes). He only sells a report if he can back it up with real, sourced examples. If he can’t, there’s no report and no charge. During the hackathon he turned down three of the ten ideas people sent him.
+For those who don’t know, demo day pitches are a strict three mins. No overruns. So I wanted an interesting angle. Digging into it I realised I had a slightly odd story to tell. Most people at a demo day are showing how their product makes money. Mine was about an agent called Mo that says NO to money (sometimes). He only sells a report if he can back it up with real, sourced examples. If he can’t, there’s no report and no charge. During the hackathon he turned down three of the ten ideas people sent him.
 
-The talk itself was over in a few minutes. The conversations went on all afternoon.
+The talk itself was over in a few minutes but the conversations went on all afternoon.
 
 People kept coming up to me – questions, ideas, people who just wanted to talk it through. I honestly lost count. The feedback was incredible, and it’s a big part of why I’m keeping the project running rather than chalking it up as a fun three weeks.
 
